@@ -1,2 +1,2 @@
 Hr Prediction for employ left
-Using logistic regression
+Using logistic regression multi variables
